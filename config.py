@@ -14,7 +14,7 @@ BOT_TOKEN = os.getenv("BOT_TOKEN")
 
 WEBAPP_URL = os.getenv(
     "WEBAPP_URL",
-    f"{APP_BASE_URL}/static/index.html?v=46",
+    f"{APP_BASE_URL}/static/index.html?v=50",
 )
 
 
@@ -86,7 +86,7 @@ PARTICIPANTS_TIMEZONE = os.getenv(
 # Воно НЕ визначає момент завершення подарунків.
 # Єдиний критерій завершення — фактичний stock у PrizeStock.
 EXPECTED_PARTICIPANTS = int(
-    os.getenv("EXPECTED_PARTICIPANTS", "151")
+    os.getenv("EXPECTED_PARTICIPANTS", "35")
 )
 
 # Режим видачі подарунків:
@@ -126,12 +126,12 @@ PRIZE_UNLOCK_SPINS: list[int] = []
 # Старт розіграшу:
 # 25 вересня 2026 року о 09:00 за Києвом
 # = 06:00 UTC.
-CAMPAIGN_START_AT_UTC = "2026-09-25T06:00:00"
+CAMPAIGN_START_AT_UTC = ''
 
 # Кінець розіграшу:
 # 25 вересня 2026 року о 20:00 за Києвом
 # = 17:00 UTC.
-CAMPAIGN_END_AT_UTC = "2026-09-25T17:00:00"
+CAMPAIGN_END_AT_UTC = ''
 
 
 # =========================
@@ -149,7 +149,7 @@ CAMPAIGN_END_AT_UTC = "2026-09-25T17:00:00"
 # і свідомо хочемо завантажити нові стартові залишки.
 PRIZE_POOL_VERSION = os.getenv(
     "PRIZE_POOL_VERSION",
-    "oxva-merch-151-prizes-v5",
+    "merch-35-prizes-v6",
 )
 
 
@@ -174,40 +174,52 @@ PRIZE_POOL_VERSION = os.getenv(
 PRIZES_ = [
     {
         "sector_index": 0,
-        "prize": "Панамка OXVA",
-        "stock": 8,
-        "weight": 8,
+        "prize": "????? OXVA",
+        "stock": 1,
+        "weight": 1
     },
     {
         "sector_index": 1,
-        "prize": "Кабель OXVA",
-        "stock": 3,
-        "weight": 3,
+        "prize": "?????? 777",
+        "stock": 6,
+        "weight": 6
     },
     {
         "sector_index": 2,
-        "prize": "Брелок OXVA",
-        "stock": 3,
-        "weight": 3,
+        "prize": "??????????",
+        "stock": 10,
+        "weight": 10
     },
     {
         "sector_index": 3,
-        "prize": "Под-система OXVA",
-        "stock": 0,
-        "weight": 0,
+        "prize": "?????",
+        "stock": 3,
+        "weight": 3
     },
     {
         "sector_index": 4,
-        "prize": "Ароматизатор в машину",
-        "stock": 10,
-        "weight": 10,
+        "prize": "????????",
+        "stock": 5,
+        "weight": 5
     },
     {
         "sector_index": 5,
-        "prize": "Пов'язка OXVA",
-        "stock": 28,
-        "weight": 28,
+        "prize": "??????? ??? ?????",
+        "stock": 4,
+        "weight": 4
     },
+    {
+        "sector_index": 6,
+        "prize": "????????? ??????",
+        "stock": 3,
+        "weight": 3
+    },
+    {
+        "sector_index": 7,
+        "prize": "???-???????",
+        "stock": 3,
+        "weight": 3
+    }
 ]
 
 

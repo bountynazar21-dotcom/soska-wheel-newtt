@@ -34,12 +34,14 @@ let wheelClosed = false;
 // 5 — Кепка
 //
 const sectors = [
-    "Панамка OXVA",
-    "Кабель OXVA",
-    "Брелок OXVA",
-    "Под-система OXVA",
-    "Ароматизатор в машину",
-    "Пов'язка OXVA"
+    "????? OXVA",
+    "?????? 777",
+    "??????????",
+    "?????",
+    "????????",
+    "??????? ??? ?????",
+    "????????? ??????",
+    "???-???????"
 ];
 
 const SECTOR_ANGLE = 360 / sectors.length;
@@ -335,16 +337,16 @@ function normalizeSectorIndex(value) {
 
 
 function getSectorIndex(prize, backendSectorIndex) {
-  const normalized = normalizeSectorIndex(backendSectorIndex);
-
-  if (normalized !== null) {
-    return normalized;
-  }
-
   const byPrize = sectors.indexOf(prize);
 
   if (byPrize !== -1) {
     return byPrize;
+  }
+
+  const normalized = normalizeSectorIndex(backendSectorIndex);
+
+  if (normalized !== null) {
+    return normalized;
   }
 
   return FALLBACK_SECTOR_INDEX;
