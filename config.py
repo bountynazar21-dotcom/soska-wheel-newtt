@@ -174,49 +174,49 @@ PRIZE_POOL_VERSION = os.getenv(
 PRIZES_ = [
     {
         "sector_index": 0,
-        "prize": "????? OXVA",
+        "prize": "Сумка OXVA",
         "stock": 1,
         "weight": 1
     },
     {
         "sector_index": 1,
-        "prize": "?????? 777",
+        "prize": "Брелок 777",
         "stock": 6,
         "weight": 6
     },
     {
         "sector_index": 2,
-        "prize": "??????????",
+        "prize": "Косметичка",
         "stock": 10,
         "weight": 10
     },
     {
         "sector_index": 3,
-        "prize": "?????",
+        "prize": "Шапка",
         "stock": 3,
         "weight": 3
     },
     {
         "sector_index": 4,
-        "prize": "????????",
+        "prize": "Гаманець",
         "stock": 5,
         "weight": 5
     },
     {
         "sector_index": 5,
-        "prize": "??????? ??? ?????",
+        "prize": "Килимок для мишки",
         "stock": 4,
         "weight": 4
     },
     {
         "sector_index": 6,
-        "prize": "????????? ??????",
+        "prize": "Пухнастий брелок",
         "stock": 3,
         "weight": 3
     },
     {
         "sector_index": 7,
-        "prize": "???-???????",
+        "prize": "Под-система",
         "stock": 3,
         "weight": 3
     }
