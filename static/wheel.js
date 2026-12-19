@@ -45,7 +45,7 @@ const sectors = [
 ];
 
 const SECTOR_ANGLE = 360 / sectors.length;
-const SAFE_CENTER_OFFSET = 22.5;
+const SAFE_CENTER_OFFSET = SECTOR_ANGLE / 2;
 const POINTER_OFFSET = 0;
 
 // Технічний fallback.
